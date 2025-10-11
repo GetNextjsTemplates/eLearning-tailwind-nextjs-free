@@ -79,3 +79,6 @@ If you find this template helpful, give it a ⭐️ and share it with your fello
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/GetNextjsTemplates/eLearning-tailwind-nextjs-free&root-directory=package)
 
 Happy coding! 💻
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
